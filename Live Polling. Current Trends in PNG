@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tok Data - PNG Trends & Polls</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Tok Data</h1>
+    <p>Live Polls & Trending Topics in Papua New Guinea</p>
+  </header>
+
+  <main>
+    <section id="trending">
+      <h2>📰 Trending News (Papua New Guinea)</h2>
+      <div id="news-container">Loading news...</div>
+    </section>
+
+    <section id="polls">
+      <h2>📊 Live Polls</h2>
+      <div id="poll-container">Loading polls...</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Tok Data | Bringing PNG’s Voice Online</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
